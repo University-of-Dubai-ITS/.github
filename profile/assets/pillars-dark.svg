@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1146" viewBox="0 0 1600 1146" role="img">
+  <title>Strategic pillars</title>
+  <desc>Five pillars holding up the digital campus. Pillar 1, Autonomous and intelligent operations: smart campus administration powered by AI agents, hyper-automation, and modern finance. Pillar 2, Next-generation academic ecosystem: AI integrated into student information systems, learning, assessment integrity, and digital thesis management. Pillar 3, Institutional data sovereignty: a single source of truth for institutional data, with secure integration to UAE federal services. Pillar 4, AI-powered research and innovation: HPC clusters, specialized research agents, and grant-proposal acceleration. Pillar 5, Cybersecurity and compliance excellence: zero-trust architecture, AI-resilient assessment, and UAE data-sovereignty compliance.</desc>
+  <rect width="1600" height="1146" fill="#0D1117"/>
+  <rect x="72" y="64" width="52" height="4" rx="2" fill="#C9A24A"/>
+  <text x="140" y="76" fill="#C9A24A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700" letter-spacing="4">STRATEGIC PILLARS</text>
+  <text x="72" y="148" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="48">Five pillars holding up the digital campus.</text>
+  <clipPath id="card1"><rect x="52.0" y="210" width="480" height="430" rx="18"/></clipPath>
+  <g clip-path="url(#card1)">
+    <rect x="52.0" y="210" width="480" height="430" fill="#122C52"/>
+    <rect x="52.0" y="210" width="480" height="7" fill="#C9A24A"/>
+  </g>
+  <rect x="80.0" y="242" width="132" height="42" rx="21" fill="#C9A24A"/>
+  <text x="146.0" y="270" fill="#0B2A5B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" text-anchor="middle">Pillar 1</text>
+  <text x="80.0" y="328" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">Autonomous &amp; Intelligent</text>
+  <text x="80.0" y="370" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">Operations</text>
+  <text x="80.0" y="430" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">Smart campus administration</text>
+  <text x="80.0" y="468" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">powered by AI agents,</text>
+  <text x="80.0" y="506" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">hyper-automation, and modern</text>
+  <text x="80.0" y="544" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">finance.</text>
+  <clipPath id="card2"><rect x="560.0" y="210" width="480" height="430" rx="18"/></clipPath>
+  <g clip-path="url(#card2)">
+    <rect x="560.0" y="210" width="480" height="430" fill="#122C52"/>
+    <rect x="560.0" y="210" width="480" height="7" fill="#C9A24A"/>
+  </g>
+  <rect x="588.0" y="242" width="132" height="42" rx="21" fill="#C9A24A"/>
+  <text x="654.0" y="270" fill="#0B2A5B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" text-anchor="middle">Pillar 2</text>
+  <text x="588.0" y="328" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">Next-Generation Academic</text>
+  <text x="588.0" y="370" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">Ecosystem</text>
+  <text x="588.0" y="430" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">AI integrated into student</text>
+  <text x="588.0" y="468" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">information systems, learning,</text>
+  <text x="588.0" y="506" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">assessment integrity, and</text>
+  <text x="588.0" y="544" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">digital thesis management.</text>
+  <clipPath id="card3"><rect x="1068.0" y="210" width="480" height="430" rx="18"/></clipPath>
+  <g clip-path="url(#card3)">
+    <rect x="1068.0" y="210" width="480" height="430" fill="#122C52"/>
+    <rect x="1068.0" y="210" width="480" height="7" fill="#C9A24A"/>
+  </g>
+  <rect x="1096.0" y="242" width="132" height="42" rx="21" fill="#C9A24A"/>
+  <text x="1162.0" y="270" fill="#0B2A5B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" text-anchor="middle">Pillar 3</text>
+  <text x="1096.0" y="328" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">Institutional Data</text>
+  <text x="1096.0" y="370" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">Sovereignty</text>
+  <text x="1096.0" y="430" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">A single source of truth for</text>
+  <text x="1096.0" y="468" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">institutional data, with secure</text>
+  <text x="1096.0" y="506" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">integration to UAE federal</text>
+  <text x="1096.0" y="544" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">services.</text>
+  <clipPath id="card4"><rect x="306.0" y="668" width="480" height="430" rx="18"/></clipPath>
+  <g clip-path="url(#card4)">
+    <rect x="306.0" y="668" width="480" height="430" fill="#122C52"/>
+    <rect x="306.0" y="668" width="480" height="7" fill="#C9A24A"/>
+  </g>
+  <rect x="334.0" y="700" width="132" height="42" rx="21" fill="#C9A24A"/>
+  <text x="400.0" y="728" fill="#0B2A5B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" text-anchor="middle">Pillar 4</text>
+  <text x="334.0" y="786" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">AI-Powered Research &amp;</text>
+  <text x="334.0" y="828" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">Innovation</text>
+  <text x="334.0" y="888" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">HPC clusters, specialized</text>
+  <text x="334.0" y="926" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">research agents, and</text>
+  <text x="334.0" y="964" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">grant-proposal acceleration.</text>
+  <clipPath id="card5"><rect x="814.0" y="668" width="480" height="430" rx="18"/></clipPath>
+  <g clip-path="url(#card5)">
+    <rect x="814.0" y="668" width="480" height="430" fill="#122C52"/>
+    <rect x="814.0" y="668" width="480" height="7" fill="#C9A24A"/>
+  </g>
+  <rect x="842.0" y="700" width="132" height="42" rx="21" fill="#C9A24A"/>
+  <text x="908.0" y="728" fill="#0B2A5B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" text-anchor="middle">Pillar 5</text>
+  <text x="842.0" y="786" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">Cybersecurity &amp;</text>
+  <text x="842.0" y="828" fill="#F7F4EE" font-family="Georgia, 'Times New Roman', serif" font-size="32">Compliance Excellence</text>
+  <text x="842.0" y="888" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">Zero-trust architecture,</text>
+  <text x="842.0" y="926" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">AI-resilient assessment, and</text>
+  <text x="842.0" y="964" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">UAE data-sovereignty</text>
+  <text x="842.0" y="1002" fill="#D5D0C4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">compliance.</text>
+</svg>
