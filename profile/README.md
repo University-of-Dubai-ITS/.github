@@ -4,7 +4,7 @@
 
 # University of Dubai IT Services
 
-**Enterprise-wide, agentic and AI-ready digital services.**
+**An AI-first, data-sovereign institution of excellence.**
 
 [![University of Dubai IT Services](https://img.shields.io/badge/University%20of%20Dubai-IT%20Services-003366?style=flat-square)](https://www.ud.ac.ae)
 [![Dubai, United Arab Emirates](https://img.shields.io/badge/Dubai-United%20Arab%20Emirates-003366?style=flat-square)](https://www.ud.ac.ae)
@@ -16,11 +16,27 @@
 
 ---
 
+## Vision
+
+An AI-first, data-sovereign University of Dubai — delivering an autonomous, intelligent campus that empowers every learner, researcher and stakeholder.
+
 ## Mission
 
-IT Services is moving the University of Dubai from silos to enterprise-wide digital services that are agentic and AI-ready.
+Modernize IT to hyper-automate operations, embed AI into teaching and research, and unify institutional data — fully aligned with UAE national strategies.
 
 This organization is the GitHub home for that work. Academic and student collaboration is published under the [University of Dubai](https://github.com/University-of-Dubai) organization.
+
+## Strategic pillars
+
+Five pillars holding up the digital campus.
+
+| Pillar | Focus |
+| :--- | :--- |
+| **Autonomous & Intelligent Operations** | Smart campus administration powered by AI agents, hyper-automation, and modern finance. |
+| **Next-Generation Academic Ecosystem** | AI integrated into student information systems, learning, assessment integrity, and digital thesis management. |
+| **Institutional Data Sovereignty** | A single source of truth for institutional data, with secure integration to UAE federal services. |
+| **AI-Powered Research & Innovation** | HPC clusters, specialized research agents, and grant-proposal acceleration. |
+| **Cybersecurity & Compliance Excellence** | Zero-trust architecture, AI-resilient assessment, and UAE data-sovereignty compliance. |
 
 ---
 
